@@ -1,0 +1,23 @@
+{
+    "name": "porta-design/php-csv-task",
+    "description": "PORTA DESIGN — test task: CSV → JSON converter",
+    "type": "project",
+    "require": {
+        "php": "^8.2",
+        "league/csv": "^9.8"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.5",
+        "phpstan/phpstan": "^1.12"
+    },
+    "autoload": {
+        "psr-4": {
+            "PortaDesign\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "PortaDesign\\Tests\\": "tests/"
+        }
+    }
+}
